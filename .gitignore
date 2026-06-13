@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large data and logs
+data/
+models/
+*.log
+*.jsonl
+*.json
+!test_features_attack.json
+!test_features_normal.json
+!test_model_ready_attack.json
+!test_model_ready_normal.json
+
+# Backup folders
+backup_before_v2_*/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
